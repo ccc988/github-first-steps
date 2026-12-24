@@ -1,33 +1,50 @@
-# GitHub 新手第一步
+# GitHub Learning Practice / GitHub 学习练习
 
-欢迎来到你的第一个 GitHub 仓库！仓库就像一个在线项目文件夹。这里不用写程序，我们先练习修改一段文字并保存。
+This private repository is a beginner-friendly practice project for learning GitHub with AI, without prior coding experience.
 
-## 你的第一个小任务
+这个私有仓库是为没有编程基础的初学者准备的练习项目，用于结合 AI 学习 GitHub。
 
-### 1. 打开这个文件
+## What This Project Covers / 本项目内容
 
-在仓库页面找到 `README.md`，点击它，再点击铅笔图标（**Edit this file**／编辑此文件）。
+- Create and edit a repository / 创建和编辑仓库
+- Save changes with commits / 用提交保存修改
+- Track tasks with Issues / 用 Issue 跟踪任务
+- Organize work with labels and milestones / 用标签和里程碑整理工作
+- Create branches and pull requests / 创建分支和合并请求
+- Use GitHub Projects for progress tracking / 用 Projects 跟踪进度
+- Use AI to prepare bilingual drafts / 用 AI 准备双语草稿
 
-### 2. 写下你的昵称
+## Bilingual GitHub Terms / 中英 GitHub 术语
 
-找到下面这行，把括号里的提示换成你愿意公开展示的昵称：
+See [`docs/GITHUB-BASIC-TERMS.md`](docs/GITHUB-BASIC-TERMS.md) for beginner-friendly explanations of common GitHub terms.
 
-> 我的昵称是：ccc988
+常见 GitHub 术语的中英文说明请查看 [`docs/GITHUB-BASIC-TERMS.md`](docs/GITHUB-BASIC-TERMS.md)。
 
-这是练习仓库；即使它目前设为私有，也请不要填写密码、电话号码、住址等敏感信息。
+## Learning Workflow / 学习流程
 
-### 3. 保存这次修改
+1. Create or open an Issue. / 创建或打开一个 Issue。
+2. Add labels and a milestone if needed. / 必要时添加标签和里程碑。
+3. Create a branch for each change. / 每次修改前创建一个分支。
+4. Ask AI for a draft, then review it yourself. / 请 AI 生成草稿，再由你亲自检查。
+5. Commit the reviewed changes. / 提交检查后的修改。
+6. Open a pull request and inspect the diff. / 创建合并请求并检查差异。
+7. Merge only when the result is correct. / 确信结果正确后再合并。
 
-点击页面上的 **Commit changes...**（提交更改）。在弹出的窗口里，先保留自动填写的说明，再点击 **Commit changes** 确认。
+## First Practice Task / 第一次练习任务
 
-“提交（commit）”可以理解为保存一个带有说明的版本。完成后，你的修改会显示在 README 页面上。
+Open the issue titled **AI Learning: Organize GitHub Basics / AI学习：整理GitHub基础术语** and review the bilingual table in the comments.
 
-### 4. 看看保存记录
+打开标题为 **AI Learning: Organize GitHub Basics / AI学习：整理GitHub基础术语** 的 Issue，并查看评论中的中英文术语表。
 
-在仓库页面找到 **Commits**（提交记录），点进去。你会看到刚才的保存记录；点开记录，还能查看具体改了什么。
+## Safe AI Workflow / 安全使用 AI
 
-## 完成啦！
+- Never include passwords, tokens, private keys, or personal information. / 不要包含密码、令牌、私钥或个人信息。
+- Ask AI for a draft, summary, or checklist. / 请 AI 提供草稿、摘要或检查清单。
+- Review every generated change before committing it. / 提交前逐项检查 AI 生成的修改。
+- Use a branch and pull request for important changes. / 对重要修改使用分支和合并请求。
 
-你已经练习了编辑文件、保存修改和查看记录。这些都是使用 GitHub 的基本方法，不需要编程知识。
+## Privacy / 隐私
 
-我正在 practice-branch 上练习修改。
+This repository is currently private. Keep credentials and private data out of every Issue, comment, commit, README, and document.
+
+此仓库目前为私有仓库。不要把账号凭据或私人数据放进 Issue、评论、提交、README 或文档中。
