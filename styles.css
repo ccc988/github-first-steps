@@ -44,6 +44,7 @@ footer a {
 
 a {
   color: #0969da;
+  text-underline-offset: 3px;
 }
 
 a:hover {
