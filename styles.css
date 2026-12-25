@@ -6,6 +6,7 @@
   --text-color: #1f2328;
   --visited-link-color: #6639ba;
   --card-shadow: 0 2px 8px rgba(31, 35, 40, 0.08);
+  --card-radius: 8px;
 }
 
 body {
@@ -88,7 +89,7 @@ li::marker {
 main {
   padding: 24px;
   background: var(--card-background);
-  border-radius: 8px;
+  border-radius: var(--card-radius);
   box-shadow: var(--card-shadow);
 }
 
