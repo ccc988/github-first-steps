@@ -46,6 +46,10 @@ a:hover {
   text-decoration-thickness: 2px;
 }
 
+a:visited {
+  color: #6639ba;
+}
+
 a:focus-visible {
   text-decoration-thickness: 2px;
   outline: 2px solid #0969da;
