@@ -42,6 +42,10 @@ footer a {
   font-weight: bold;
 }
 
+a {
+  color: #0969da;
+}
+
 a:hover {
   text-decoration-thickness: 2px;
 }
