@@ -10,6 +10,7 @@
   --content-width: 800px;
   --section-padding: 16px;
   --section-background: #f6f8fa;
+  --link-hover-color: #0550ae;
 }
 
 body {
@@ -64,12 +65,13 @@ a {
     text-decoration-thickness 0.2s ease;
 }
 
-a:hover {
-  text-decoration-thickness: 2px;
-}
-
 a:visited {
   color: var(--visited-link-color);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+  color: var(--link-hover-color);
 }
 
 a:active {
@@ -141,5 +143,6 @@ section h2 {
     --visited-link-color: #bc8cff;
     --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
     --section-background: #1c2128;
+    --link-hover-color: #79c0ff;
   }
 }
