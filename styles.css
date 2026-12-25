@@ -44,3 +44,9 @@ footer a:hover {
 footer a:focus-visible {
   text-decoration-thickness: 2px;
 }
+
+header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #d1d9e0;
+}
