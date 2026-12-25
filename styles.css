@@ -7,10 +7,11 @@
   --visited-link-color: #6639ba;
   --card-shadow: 0 2px 8px rgba(31, 35, 40, 0.08);
   --card-radius: 8px;
+  --content-width: 800px;
 }
 
 body {
-  max-width: 800px;
+  max-width: var(--content-width);
   margin: 40px auto;
   padding: 0 20px;
   font-family: sans-serif;
