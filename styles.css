@@ -30,6 +30,7 @@ body {
   font-size: 18px;
   color: var(--text-color);
   background: var(--page-background);
+  line-height: 1.6;
 }
 
 h1 {
@@ -37,10 +38,6 @@ h1 {
   text-align: center;
   font-size: var(--heading-size);
   line-height: 1.2;
-}
-
-p {
-  line-height: 1.6;
 }
 
 h2 {
