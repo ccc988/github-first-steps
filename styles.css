@@ -2,6 +2,7 @@
   --primary-color: #0969da;
   --page-background: #f6f8fa;
   --card-background: #ffffff;
+  --border-color: #d1d9e0;
 }
 
 body {
@@ -41,7 +42,7 @@ ol {
 footer {
   margin-top: 32px;
   padding-top: 16px;
-  border-top: 1px solid #d1d9e0;
+  border-top: 1px solid var(--border-color);
 }
 
 footer a {
@@ -74,7 +75,7 @@ a:focus-visible {
 header {
   margin-bottom: 24px;
   padding-bottom: 16px;
-  border-bottom: 1px solid #d1d9e0;
+  border-bottom: 1px solid var(--border-color);
 }
 
 li::marker {
@@ -106,7 +107,7 @@ main {
 section {
   margin-bottom: 24px;
   padding: 16px;
-  border-left: 3px solid #d1d9e0;
+  border-left: 3px solid var(--border-color);
   background: var(--page-background);
 }
 
