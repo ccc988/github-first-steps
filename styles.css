@@ -123,3 +123,9 @@ section {
 section h2 {
   margin-top: 0;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  a {
+    transition: none;
+  }
+}
