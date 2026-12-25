@@ -40,3 +40,7 @@ footer a {
 footer a:hover {
   text-decoration-thickness: 2px;
 }
+
+footer a:focus-visible {
+  text-decoration-thickness: 2px;
+}
