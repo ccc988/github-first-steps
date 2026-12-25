@@ -3,6 +3,7 @@
   --page-background: #f6f8fa;
   --card-background: #ffffff;
   --border-color: #d1d9e0;
+  --text-color: #1f2328;
 }
 
 body {
@@ -11,7 +12,7 @@ body {
   padding: 0 20px;
   font-family: sans-serif;
   font-size: 18px;
-  color: #1f2328;
+  color: var(--text-color);
   background: var(--page-background);
 }
 
@@ -63,7 +64,7 @@ a:visited {
 }
 
 a:active {
-  color: #1f2328;
+  color: var(--text-color);
 }
 
 a:focus-visible {
