@@ -12,12 +12,14 @@
   --section-background: #f6f8fa;
   --link-hover-color: #0550ae;
   --link-underline-thickness: 2px;
+  --page-gutter: 20px;
+
 }
 
 body {
   max-width: var(--content-width);
   margin: 40px auto;
-  padding: 0 20px;
+  padding: 0 var(--page-gutter);
   font-family: sans-serif;
   font-size: 18px;
   color: var(--text-color);
@@ -103,9 +105,12 @@ main {
 }
 
 @media (max-width: 600px) {
+  :root {
+    --page-gutter: 12px;
+  }
+  
   body {
     margin: 20px auto;
-    padding: 0 12px;
   }
 
   main {
