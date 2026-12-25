@@ -4,6 +4,21 @@ This public repository is a beginner-friendly practice project for learning GitH
 
 这个公开仓库是为没有编程基础的初学者准备的练习项目，用于结合 AI 学习 GitHub。
 
+## Website / 网页
+
+Visit the [live website](https://ccc988.github.io/github-first-steps/). It is published with GitHub Pages from the `main` branch.
+
+访问[在线网站](https://ccc988.github.io/github-first-steps/)。网站由 GitHub Pages 从 `main` 分支发布。
+
+- `index.html` contains the page structure and bilingual content. / `index.html` 保存网页结构和双语内容。
+- `styles.css` controls the layout, colors, accessibility, and print styles. / `styles.css` 控制布局、颜色、无障碍功能和打印样式。
+- `favicon.svg` is the browser tab icon. / `favicon.svg` 是浏览器标签页图标。
+- `404.html` is shown when a page cannot be found. / 找不到页面时会显示 `404.html`。
+
+The website supports narrow screens, light and dark color schemes, keyboard navigation, and print-friendly styling.
+
+网站支持窄屏、浅色和深色主题、键盘导航以及适合打印的样式。
+
 ## What This Project Covers / 本项目内容
 
 - Create and edit a repository / 创建和编辑仓库
