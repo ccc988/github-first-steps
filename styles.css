@@ -1,3 +1,7 @@
+:root {
+  --link-color: #0969da;
+}
+
 body {
   max-width: 800px;
   margin: 40px auto;
@@ -43,7 +47,7 @@ footer a {
 }
 
 a {
-  color: #0969da;
+  color: var(--link-color);
   text-underline-offset: 3px;
 }
 
