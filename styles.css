@@ -58,6 +58,7 @@ footer a {
 a {
   color: var(--primary-color);
   text-underline-offset: 3px;
+  transition: color 0.2s ease;
 }
 
 a:hover {
