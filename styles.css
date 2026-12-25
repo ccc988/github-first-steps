@@ -148,3 +148,27 @@ section h2 {
     --link-hover-color: #79c0ff;
   }
 }
+
+@media print {
+  body {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    color: #000;
+    background: #fff;
+  }
+
+  main {
+    background: #fff;
+    box-shadow: none;
+  }
+
+  section {
+    background: #fff;
+  }
+
+  a,
+  a:visited {
+    color: #000;
+  }
+}
