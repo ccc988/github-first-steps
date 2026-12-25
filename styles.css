@@ -56,3 +56,9 @@ header {
 li::marker {
   color: #0969da;
 }
+
+main {
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 8px;
+}
