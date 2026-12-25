@@ -87,3 +87,7 @@ section {
   padding-left: 16px;
   border-left: 3px solid #d1d9e0;
 }
+
+section h2 {
+  margin-top: 0;
+}
