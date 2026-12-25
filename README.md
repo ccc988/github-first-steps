@@ -2,7 +2,6 @@
 
 This public repository is a beginner-friendly practice project for learning GitHub with AI, without prior coding experience.
 
-
 这个公开仓库是为没有编程基础的初学者准备的练习项目，用于结合 AI 学习 GitHub。
 
 ## What This Project Covers / 本项目内容
