@@ -175,4 +175,10 @@ section h2 {
   a:visited {
     color: #000;
   }
+
+  h1,
+  h2,
+  li::marker {
+    color: #000;
+  }
 }
