@@ -158,6 +158,14 @@ section h2 {
     display: none;
   }
   
+  h1 {
+    font-size: 24pt;
+  }
+
+  h2 {
+    font-size: 18pt;
+  }
+  
   body {
     max-width: none;
     margin: 0;
