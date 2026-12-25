@@ -9,6 +9,7 @@
   --card-radius: 8px;
   --content-width: 800px;
   --section-padding: 16px;
+  --section-background: #f6f8fa;
 }
 
 body {
@@ -117,7 +118,7 @@ section {
   margin-bottom: 24px;
   padding: var(--section-padding);
   border-left: 3px solid var(--border-color);
-  background: var(--page-background);
+  background: var(--section-background);
 }
 
 section h2 {
@@ -139,5 +140,6 @@ section h2 {
     --text-color: #e6edf3;
     --visited-link-color: #bc8cff;
     --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    --section-background: #1c2128;
   }
 }
