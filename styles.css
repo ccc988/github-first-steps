@@ -107,6 +107,7 @@ main {
 @media (max-width: 600px) {
   :root {
     --page-gutter: 12px;
+    --section-padding: 12px;
   }
   
   body {
