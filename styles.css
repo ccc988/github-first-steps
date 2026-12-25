@@ -32,3 +32,7 @@ footer {
   padding-top: 16px;
   border-top: 1px solid #d1d9e0;
 }
+
+footer a {
+  font-weight: bold;
+}
