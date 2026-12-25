@@ -13,7 +13,7 @@
   --link-hover-color: #0550ae;
   --link-underline-thickness: 2px;
   --page-gutter: 20px;
-
+  --heading-size: 2.5rem;
 }
 
 body {
@@ -29,7 +29,7 @@ body {
 h1 {
   color: var(--primary-color);
   text-align: center;
-  font-size: 2.5rem;
+  font-size: var(--heading-size);
   line-height: 1.2;
 }
 
@@ -108,6 +108,7 @@ main {
   :root {
     --page-gutter: 12px;
     --section-padding: 12px;
+    --heading-size: 2rem;
   }
   
   body {
@@ -116,10 +117,6 @@ main {
 
   main {
     padding: 16px;
-  }
-
-  h1 {
-    font-size: 2rem;
   }
 }
 
