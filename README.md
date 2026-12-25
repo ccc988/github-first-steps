@@ -1,8 +1,9 @@
 # GitHub Learning Practice / GitHub 学习练习
 
-This private repository is a beginner-friendly practice project for learning GitHub with AI, without prior coding experience.
+This public repository is a beginner-friendly practice project for learning GitHub with AI, without prior coding experience.
 
-这个私有仓库是为没有编程基础的初学者准备的练习项目，用于结合 AI 学习 GitHub。
+
+这个公开仓库是为没有编程基础的初学者准备的练习项目，用于结合 AI 学习 GitHub。
 
 ## What This Project Covers / 本项目内容
 
@@ -45,6 +46,6 @@ Open the issue titled **AI Learning: Organize GitHub Basics / AI学习：整理G
 
 ## Privacy / 隐私
 
-This repository is currently private. Keep credentials and private data out of every Issue, comment, commit, README, and document.
+This repository is public. Anyone may be able to view its contents, including Issues, comments, commits, README, and documents. Never share passwords, tokens, private keys, or sensitive personal information.
 
-此仓库目前为私有仓库。不要把账号凭据或私人数据放进 Issue、评论、提交、README 或文档中。
+此仓库是公开的。任何人都可能查看其中的内容，包括 Issue、评论、提交、README 和文档。切勿分享密码、令牌、私钥或敏感个人信息。
