@@ -81,3 +81,7 @@ main {
     font-size: 2rem;
   }
 }
+
+section {
+  margin-bottom: 24px;
+}
