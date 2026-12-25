@@ -26,3 +26,9 @@ ul {
 ol {
   line-height: 1.8;
 }
+
+footer {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid #d1d9e0;
+}
