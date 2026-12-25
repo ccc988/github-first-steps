@@ -63,3 +63,14 @@ main {
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(31, 35, 40, 0.08);
 }
+
+@media (max-width: 600px) {
+  body {
+    margin: 20px auto;
+    padding: 0 12px;
+  }
+
+  main {
+    padding: 16px;
+  }
+}
