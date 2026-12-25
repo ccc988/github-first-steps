@@ -84,4 +84,6 @@ main {
 
 section {
   margin-bottom: 24px;
+  padding-left: 16px;
+  border-left: 3px solid #d1d9e0;
 }
