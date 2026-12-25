@@ -8,6 +8,7 @@
   --card-shadow: 0 2px 8px rgba(31, 35, 40, 0.08);
   --card-radius: 8px;
   --content-width: 800px;
+  --section-padding: 16px;
 }
 
 body {
@@ -111,7 +112,7 @@ main {
 
 section {
   margin-bottom: 24px;
-  padding: 16px;
+  padding: var(--section-padding);
   border-left: 3px solid var(--border-color);
   background: var(--page-background);
 }
