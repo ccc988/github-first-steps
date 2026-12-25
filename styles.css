@@ -1,5 +1,6 @@
 :root {
   --primary-color: #0969da;
+  --page-background: #f6f8fa;
 }
 
 body {
@@ -9,7 +10,7 @@ body {
   font-family: sans-serif;
   font-size: 18px;
   color: #1f2328;
-  background: #f6f8fa;
+  background: var(--page-background);
 }
 
 h1 {
@@ -105,7 +106,7 @@ section {
   margin-bottom: 24px;
   padding: 16px;
   border-left: 3px solid #d1d9e0;
-  background: #f6f8fa;
+  background: var(--page-background);
 }
 
 section h2 {
