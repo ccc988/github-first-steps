@@ -11,6 +11,7 @@
   --section-padding: 16px;
   --section-background: #f6f8fa;
   --link-hover-color: #0550ae;
+  --link-underline-thickness: 2px;
 }
 
 body {
@@ -70,7 +71,7 @@ a:visited {
 }
 
 a:hover {
-  text-decoration-thickness: 2px;
+  text-decoration-thickness: var(--link-underline-thickness);
   color: var(--link-hover-color);
 }
 
@@ -79,7 +80,7 @@ a:active {
 }
 
 a:focus-visible {
-  text-decoration-thickness: 2px;
+  text-decoration-thickness: var(--link-underline-thickness);
   outline: 2px solid var(--primary-color);
   outline-offset: 3px;
 }
