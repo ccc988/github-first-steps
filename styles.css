@@ -1,5 +1,5 @@
 :root {
-  --link-color: #0969da;
+  --primary-color: #0969da;
 }
 
 body {
@@ -13,7 +13,7 @@ body {
 }
 
 h1 {
-  color: var(--link-color);
+  color: var(--primary-color);
   text-align: center;
   font-size: 2.5rem;
   line-height: 1.2;
@@ -25,7 +25,7 @@ p {
 
 h2 {
   margin-top: 24px;
-  color: var(--link-color);
+  color: var(--primary-color);
 }
 
 ul {
@@ -47,7 +47,7 @@ footer a {
 }
 
 a {
-  color: var(--link-color);
+  color: var(--primary-color);
   text-underline-offset: 3px;
 }
 
@@ -65,7 +65,7 @@ a:active {
 
 a:focus-visible {
   text-decoration-thickness: 2px;
-  outline: 2px solid #0969da;
+  outline: 2px solid var(--primary-color);
   outline-offset: 3px;
 }
 
@@ -76,7 +76,7 @@ header {
 }
 
 li::marker {
-  color: #0969da;
+  color: var(--primary-color);
 }
 
 main {
