@@ -55,6 +55,10 @@ a:visited {
   color: #6639ba;
 }
 
+a:active {
+  color: #1f2328;
+}
+
 a:focus-visible {
   text-decoration-thickness: 2px;
   outline: 2px solid #0969da;
