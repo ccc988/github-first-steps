@@ -150,6 +150,10 @@ section h2 {
 }
 
 @media print {
+  footer {
+    display: none;
+  }
+  
   body {
     max-width: none;
     margin: 0;
